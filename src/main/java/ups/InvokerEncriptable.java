@@ -1,9 +1,9 @@
 package ups;
 
-public class IvokerEncriptable <T>{
+public class InvokerEncriptable<T>{
     private IEncriptable<T> algoritmo;
 
-    public IvokerEncriptable(IEncriptable<T> algoritmo) {
+    public InvokerEncriptable(IEncriptable<T> algoritmo) {
         this.algoritmo = algoritmo;
     }
     public void encriptar(T dato) {
