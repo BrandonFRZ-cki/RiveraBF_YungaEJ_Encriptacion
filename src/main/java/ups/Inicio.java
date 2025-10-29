@@ -2,9 +2,19 @@ package ups;
 
 public class Inicio {
     public static void main(String[] args) {
-        System.out.println("Hola Mundo");
+        testDesplazamiento();
     }
 
-    public static void TestDesplazamiento() {}
+    public static void testDesplazamiento() {
+        String mensaje = "HELLO";
+        int desplazamiento = 3;
+
+        IEncriptable<String> algoritmo = new EncriptadorDesplazamiento(desplazamiento);
+        InvokerEncriptable<String> invoker = new InvokerEncriptable<>(algoritmo);
+
+        String resultado = invoker.encriptar(mensaje);
+        System.out.println(resultado);
+
+    }
     public static void TestBit(){}
 }
